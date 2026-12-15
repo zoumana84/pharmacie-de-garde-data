@@ -1,5 +1,7 @@
 # Pharmacies de garde – Abidjan
 
+[![On GitHub's Eye View](https://img.shields.io/badge/on-GitHub's_Eye_View-39d0ff)](https://johnnythetank.github.io/githubs-eye-view/#layers=abidjan-duty-pharmacies)
+
 On-duty pharmacy roster used by the **Pharmacy De Garde** app.
 
 - **Source:** the official monthly "tour de garde" posted by the UNPPCI (Union Nationale des Pharmaciens Privés de Côte d'Ivoire) at <https://www.unppci.org>. One-week correction sheets ("SEMAINE DU …") are applied on top of the monthly roster.
